@@ -1,5 +1,5 @@
 // Cambia esta URL cuando lo subas a Render
-const API_URL = "http://localhost:8000/index.php"; 
+const API_URL = "https://tarea6-calculadora-php.onrender.com"; 
 
 async function llamarApi(tipo, operacion) {
     const a = document.getElementById('numA').value;
